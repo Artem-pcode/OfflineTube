@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OfflineTube</string>
+    <string name="tile_label">Музыка</string>
+    <string name="tile_subtitle_playing">Играет</string>
+    <string name="tile_subtitle_idle">Нажми, чтобы играть</string>
+    <string name="tile_nothing_to_play">В библиотеке пока нет скачанных треков</string>
+    <string name="notif_channel_sync">Синхронизация плейлистов</string>
+    <string name="notif_channel_playback">Воспроизведение</string>
+    <string name="notif_sync_title">Синхронизация плейлистов</string>
+    <string name="notif_playback_starting">Запуск воспроизведения…</string>
+</resources>

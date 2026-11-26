@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OfflineTube</string>
+    <string name="tile_label">Music</string>
+    <string name="tile_subtitle_playing">Playing</string>
+    <string name="tile_subtitle_idle">Tap to play</string>
+    <string name="tile_nothing_to_play">No downloaded tracks yet</string>
+    <string name="notif_channel_sync">Playlist sync</string>
+    <string name="notif_channel_playback">Playback</string>
+    <string name="notif_sync_title">Syncing playlists</string>
+    <string name="notif_playback_starting">Starting playback…</string>
+</resources>
